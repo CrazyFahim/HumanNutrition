@@ -1,7 +1,6 @@
 # Human Nutrition RAG
 
-Search the included *Human Nutrition: 2020 Edition* textbook or ask a local language model to answer using passages from it. The project follows [the notebook](rag-from-scratch.ipynb) from PDF extraction through sentence chunking, embeddings, vector search, and answer generation.
-
+Search the included *Human Nutrition: 2020 Edition* textbook or ask a local language model to answer using passages from it. 
 ## Open the web app
 
 On Windows, double-click [Open Nutrition Assistant.pyw](<Open Nutrition Assistant.pyw>) from the project folder. If Windows prompts for an app, choose Python. The launcher uses the installed Python environment and opens the assistant in your default browser. Use the setup commands below once if you still need to install dependencies or build the index.
